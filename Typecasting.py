@@ -1,5 +1,4 @@
 #Changing one datatype another datatype
-
 #int -->45
 #float-->45.5 to decimal
 #String--->"ANNAMALAI"
@@ -20,6 +19,5 @@ print(hello)
 
 Weight=float(input("Enter the Weight"))
 print("My weight is",Weight)
-
 print(int(Weight))
 
