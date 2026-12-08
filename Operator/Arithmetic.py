@@ -16,12 +16,12 @@ print("hell0")
 
 
 #BIILING
-# purchase_price=float(input("Enter the Product price"))
-# quantity=int(input("Enter The Product Quantity"))
-# total=purchase_price*quantity   #total=1000*10
-# tax=total * 1.10 #tax=10000*1.10
-# final_amount=total+tax
-# print("Total Product Price",final_amount)
+purchase_price=float(input("Enter the Product price"))
+quantity=int(input("Enter The Product Quantity"))
+total=purchase_price*quantity   #total=1000*10
+tax=total * 1.10 #tax=10000*1.10
+final_amount=total+tax
+print("Total Product Price",final_amount)
 
 
 #Discount
