@@ -11,21 +11,21 @@
 
 #Theater Booking
 #for seats in range(1,10):
-# seats=1
-# while seats<=10: #1<=10-->True
-#     amount=int(input("Tell us ticket price"))
-#     if amount>=190:
-#         print("Ticket Booked @",seats)
-#         seats+=1 # 1+=1=2
-#     else:
-#         print("Thank you")    
+seats=1
+while seats<=10: #1<=10-->True
+    amount=int(input("Tell us ticket price"))
+    if amount>=190:
+        print("Ticket Booked @",seats)
+        seats+=1 # 1+=1=2
+    else:
+        print("Thank you")    
 
 #ODD OR EVEN
 
-n=int(input("Tell us numbers"))
-while n>0:
-    if n%2==0:
-        print(n,'Even')
-    else:
-        print(n,'Odd')   
-    n=0        
+# n=int(input("Tell us numbers"))
+# while n>0:
+#     if n%2==0:
+#         print(n,'Even')
+#     else:
+#         print(n,'Odd')   
+#     n=0        

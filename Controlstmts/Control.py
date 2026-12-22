@@ -41,12 +41,12 @@
 
 #ELIF
 #BUS 
-Gender=input("ENter The Gender")
-if Gender=="Male":   #Female == Male --->False
-    print("You buy the ticket")
-elif Gender =="Female":  #Female == Female --->True
-    print("you have free ticket") 
-elif Gender == "Transgender":
-    print("Half ticket")
-else:
-    print("Thank you cme again")    
+# Gender=input("ENter The Gender")
+# if Gender=="Male":   #Female == Male --->False
+#     print("You buy the ticket")
+# elif Gender =="Female":  #Female == Female --->True
+#     print("you have free ticket") 
+# elif Gender == "Transgender":
+#     print("Half ticket")
+# else:
+#     print("Thank you cme again")    
